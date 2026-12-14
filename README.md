@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.comhorizon-aquitaine/peinture-batiment/raw/main/the-mirror-convergence-cover-1.jpg" alt="the mirror (img-1) by : Convergence Human And Technology" width="100%" height="100%">
+  <img src="https://github.comhorizon-aquitaine/peinture-batiment/raw/main/logo-horizon-peinture-seignosse.jpg" alt="Logo de l'entreprise Horizon Peinture générale du bâtiment à Seignosse" width="100%" height="100%">
 </p>
 
 # HORIZON
