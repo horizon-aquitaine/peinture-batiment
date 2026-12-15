@@ -1,4 +1,138 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://horizon-aquitaine.github.io/peinture-batiment/</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>1.0</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://horizon-aquitaine.github.io/peinture-batiment/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://horizon-aquitaine.github.io/peinture-batiment/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://horizon-aquitaine.github.io/peinture-batiment/index-en.html"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://horizon-aquitaine.github.io/peinture-batiment/index-eu.html"/>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://horizon-aquitaine.github.io/peinture-batiment/index-en.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://horizon-aquitaine.github.io/peinture-batiment/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://horizon-aquitaine.github.io/peinture-batiment/index-en.html"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://horizon-aquitaine.github.io/peinture-batiment/index-eu.html"/>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://horizon-aquitaine.github.io/peinture-batiment/index-eu.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://horizon-aquitaine.github.io/peinture-batiment/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://horizon-aquitaine.github.io/peinture-batiment/index-en.html"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://horizon-aquitaine.github.io/peinture-batiment/index-eu.html"/>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://horizon-aquitaine.github.io/peinture-batiment/infos.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://horizon-aquitaine.github.io/peinture-batiment/infos.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://horizon-aquitaine.github.io/peinture-batiment/infos-en.html"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://horizon-aquitaine.github.io/peinture-batiment/infos-eu.html"/>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://horizon-aquitaine.github.io/peinture-batiment/infos-en.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://horizon-aquitaine.github.io/peinture-batiment/infos.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://horizon-aquitaine.github.io/peinture-batiment/infos-en.html"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://horizon-aquitaine.github.io/peinture-batiment/infos-eu.html"/>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://horizon-aquitaine.github.io/peinture-batiment/infos-eu.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://horizon-aquitaine.github.io/peinture-batiment/infos.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://horizon-aquitaine.github.io/peinture-batiment/infos-en.html"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://horizon-aquitaine.github.io/peinture-batiment/infos-eu.html"/>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://horizon-aquitaine.github.io/peinture-batiment/services.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://horizon-aquitaine.github.io/peinture-batiment/services.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://horizon-aquitaine.github.io/peinture-batiment/services-en.html"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://horizon-aquitaine.github.io/peinture-batiment/services-eu.html"/>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://horizon-aquitaine.github.io/peinture-batiment/services-en.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://horizon-aquitaine.github.io/peinture-batiment/services.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://horizon-aquitaine.github.io/peinture-batiment/services-en.html"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://horizon-aquitaine.github.io/peinture-batiment/services-eu.html"/>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://horizon-aquitaine.github.io/peinture-batiment/services-eu.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://horizon-aquitaine.github.io/peinture-batiment/services.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://horizon-aquitaine.github.io/peinture-batiment/services-en.html"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://horizon-aquitaine.github.io/peinture-batiment/services-eu.html"/>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://horizon-aquitaine.github.io/peinture-batiment/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://horizon-aquitaine.github.io/peinture-batiment/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://horizon-aquitaine.github.io/peinture-batiment/contact-en.html"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://horizon-aquitaine.github.io/peinture-batiment/contact-eu.html"/>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://horizon-aquitaine.github.io/peinture-batiment/contact-en.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://horizon-aquitaine.github.io/peinture-batiment/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://horizon-aquitaine.github.io/peinture-batiment/contact-en.html"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://horizon-aquitaine.github.io/peinture-batiment/contact-eu.html"/>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://horizon-aquitaine.github.io/peinture-batiment/contact-eu.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://horizon-aquitaine.github.io/peinture-batiment/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://horizon-aquitaine.github.io/peinture-batiment/contact-en.html"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://horizon-aquitaine.github.io/peinture-batiment/contact-eu.html"/>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://horizon-aquitaine.github.io/peinture-batiment/mentions-legales.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://horizon-aquitaine.github.io/peinture-batiment/mentions-legales.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://horizon-aquitaine.github.io/peinture-batiment/mentions-legales-en.html"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://horizon-aquitaine.github.io/peinture-batiment/mentions-legales-eu.html"/>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://horizon-aquitaine.github.io/peinture-batiment/mentions-legales-en.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://horizon-aquitaine.github.io/peinture-batiment/mentions-legales.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://horizon-aquitaine.github.io/peinture-batiment/mentions-legales-en.html"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://horizon-aquitaine.github.io/peinture-batiment/mentions-legales-eu.html"/>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://horizon-aquitaine.github.io/peinture-batiment/mentions-legales-eu.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://horizon-aquitaine.github.io/peinture-batiment/mentions-legales.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://horizon-aquitaine.github.io/peinture-batiment/mentions-legales-en.html"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://horizon-aquitaine.github.io/peinture-batiment/mentions-legales-eu.html"/>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
