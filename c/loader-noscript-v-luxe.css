@@ -1,0 +1,189 @@
+/* ==========================================================================
+   FICHIER : loader-noscript-v-luxe.css
+   VERSION : 1.0.0
+   DATE : Juin 2026
+   AUTEUR : Madjeek Group 
+
+   NOSCRIPT : FALLBACK PQUAND JAVASCRIPT EST DÉSACTIVÉ
+     Ce bloc ne s'active que si l'utilisateur a désactivé JS.
+     Il force l'affichage du contenu et masque le loader.
+     Le site gère proprement les utilisateurs sans JavaScript.
+
+     C'est une excellente pratique d'accessibilité et de progressive enhancement.
+     Avec ce fichier en place :
+     Un utilisateur avec JS verra le loader, puis le site complet (comportement normal).
+     Un utilisateur sans JS verra le contenu directement (sans passer par l'écran de chargement), 
+     dans un thème fonctionnel même si certaines interactions sont absentes.
+
+    Verdict final : La ligne <noscript> est une excellente idée.
+    ce fichier : il forcera l'affichage du contenu quand JS est désactivé. Ce n'est pas obligatoire mais c'est une excellente pratique.
+
+     Implantation  :
+
+     <link rel="stylesheet" href="c/loader-v-luxe.css" type="text/css">
+     
+     <noscript>
+     <link rel="stylesheet" href="c/loader-noscript-v-luxe.css" type="text/css">
+     </noscript>
+   
+   ==========================================================================
+   📌 À QUOI SERT CE FICHIER ?
+   ==========================================================================
+   
+   Ce fichier CSS ne se charge que lorsque JavaScript est DÉSACTIVÉ dans le
+   navigateur de l'utilisateur. Il est activé via la balise <noscript>.
+   
+   Pourquoi est-ce important ?
+   
+   1. PROGRESSIVE ENHANCEMENT (Amélioration progressive)
+      → Un site doit rester fonctionnel même sans JavaScript.
+      → Cette approche est une bonne pratique d'accessibilité.
+   
+   2. WCAG 2.2 - 2.2.5 (AAA) : Authentification sans limite de temps
+      → Même sans JS, l'utilisateur doit pouvoir accéder au contenu.
+   
+   3. WCAG 2.2 - 3.3.1 (AA) : Identification des erreurs
+      → L'utilisateur sans JS ne doit pas être bloqué par un loader infini.
+   
+   4. EXPÉRIENCE UTILISATEUR
+      → Un utilisateur qui a désactivé JS (par choix ou par sécurité)
+        verra le contenu IMMÉDIATEMENT, sans écran de chargement.
+   
+   ==========================================================================
+   🔧 COMMENT ÇA FONCTIONNE ?
+   ==========================================================================
+   
+   Étape 1 : L'utilisateur arrive sur la page avec JavaScript désactivé.
+   
+   Étape 2 : Le navigateur ignore tous les scripts JS mais lit le HTML.
+   
+   Étape 3 : La balise <noscript> est interprétée. Son contenu (ce CSS)
+            est appliqué à la page.
+   
+   Étape 4 : Ce fichier CSS force :
+            - La DISPARITION du loader (#loader { display: none !important; })
+            - L'APPARITION du contenu (#page { opacity: 1 !important; })
+            - Un thème clair fonctionnel (body { background-color: #FFFDF9; ... })
+            - Le masquage des éléments qui dépendent du JS
+   
+   Résultat : L'utilisateur voit le site normalement, sans jamais voir le loader.
+   
+   ==========================================================================
+   📊 COMPARAISON : AVEC JS vs SANS JS
+   ==========================================================================
+   
+   | Situation                     | Avec JS activé           | Sans JS (grâce à ce fichier) |
+   |-------------------------------|--------------------------|------------------------------|
+   | Affichage du loader           | ✅ Oui, puis disparaît    | ❌ Jamais affiché            |
+   | Contenu principal             | Apparaît après chargement | ✅ Directement visible       |
+   | Mode clair/sombre (toggle)    | ✅ Fonctionnel            | ❌ Désactivé (fixé au clair) |
+   | Modale USER, recherche, etc.  | ✅ Fonctionnel            | ❌ Désactivé (masqué)        |
+   | Expérience utilisateur        | Optimale                  | Fonctionnelle (sans fioritures) |
+   
+   ==========================================================================
+   🎯 POURQUOI CES RÈGLES SPÉCIFIQUES ?
+   ==========================================================================
+   
+   Règle 1 : #loader { display: none !important; }
+   → Sans JS, le loader ne se cacherait JAMAIS automatiquement.
+   → L'utilisateur resterait bloqué sur un écran "Chargement..." infini.
+   → !important garantit que cette règle surpasse toutes les autres.
+   
+   Règle 2 : #page { opacity: 1 !important; display: block !important; }
+   → Normalement, #page a opacity: 0 (caché) tant que le loader est visible.
+   → Le JS change opacity à 1 après chargement.
+   → Sans JS, on force opacity: 1 et display: block pour que le contenu soit visible.
+   
+   Règle 3 : body { background-color: #FFFDF9 !important; color: #16110D !important; }
+   → Sans JS, le toggler darkmode ne fonctionne pas.
+   → On fixe le thème CLAIR par défaut pour garantir une lisibilité optimale.
+   → WCAG 1.4.3 : Le contraste doit être ≥ 4.5:1 (ici il dépasse 7:1).
+   
+   Règle 4 : .menu-h, .search-modal, #fc84-user-modal-overlay, .lightbox { display: none !important; }
+   → Ces éléments dépendent TOUS de JavaScript pour fonctionner.
+   → Sans JS, ils resteraient visibles mais inutilisables, ce qui frustrerait l'utilisateur.
+   → On les masque proprement pour une interface épurée.
+   
+   ==========================================================================
+   📚 SOURCES ET NORMES RESPECTÉES
+   ==========================================================================
+   
+   - WCAG 2.2 - 2.2.5 (AAA) : Authentification sans limite de temps
+   - WCAG 2.2 - 3.3.1 (AA) : Identification des erreurs
+   - WCAG 2.2 - 1.4.3 (AA) : Contraste minimum (niveau AAA avec nos couleurs)
+   - Progressive Enhancement (principe fondamental du web)
+   - Graceful Degradation (dégradation élégante)
+   
+   ==========================================================================
+   @end
+   ========================================================================== */
+
+/* ==========================================================================
+   RÈGLE N°1 : FORCER LA DISPARITION COMPLÈTE DU LOADER
+   ==========================================================================
+   Sans cette règle, le loader resterait affiché indéfiniment car le JS
+   qui le cache ne s'exécute pas. !important garantit que cette règle
+   surpasse toutes les autres déclarations CSS (même celles du loader principal).
+   ========================================================================== */
+#loader {
+    display: none !important;
+}
+
+/* ==========================================================================
+   RÈGLE N°2 : FORCER L'APPARITION DU CONTENU PRINCIPAL
+   ==========================================================================
+   Normalement, #page a opacity: 0 (caché) tant que le loader n'a pas fini.
+   Le JS modifie opacity à 1 après chargement. Sans JS, on force directement
+   l'affichage du contenu. display: block garantit que l'élément est visible.
+   ========================================================================== */
+#page {
+    opacity: 1 !important;
+    display: block !important;
+}
+
+/* ==========================================================================
+   RÈGLE N°3 : FORCER UN THÈME CLAIR FONCTIONNEL
+   ==========================================================================
+   Sans JS, le toggler darkmode (bouton soleil/lune) ne fonctionne pas.
+   On fixe donc un thème CLAIR par défaut avec des couleurs WCAG AAA.
+   
+   Les couleurs utilisées sont identiques à celles du thème clair principal :
+   - Fond : #FFFDF9 (blanc légèrement chaud)
+   - Texte : #16110D (noir profond mais pas pur)
+   
+   Le rapport de contraste dépasse 7:1, dépassant l'exigence WCAG AA (4.5:1).
+   ========================================================================== */
+body {
+    background-color: #FFFDF9 !important;
+    color: #16110D !important;
+}
+
+/* ==========================================================================
+   RÈGLE N°4 : MASQUER LES ÉLÉMENTS QUI DÉPENDENT DE JAVASCRIPT
+   ==========================================================================
+   Ces éléments (menu hamburger, modale de recherche, modale utilisateur,
+   lightbox vidéo) nécessitent JS pour fonctionner. Sans JS, ils resteraient
+   visibles mais inutilisables, ce qui créerait une expérience frustrante.
+   
+   En les masquant, on offre une interface épurée et compréhensible.
+   
+   Éléments masqués :
+   - .menu-h : menu mobile hamburger (JS pour ouverture/fermeture)
+   - .search-modal : modale de recherche (JS pour affichage et recherche)
+   - #fc84-user-modal-overlay : modale des cookies (JS pour consentement)
+   - .lightbox : lightbox vidéo (JS pour lecture et contrôle)
+   ========================================================================== */
+.menu-h,
+.search-modal,
+#fc84-user-modal-overlay,
+.lightbox {
+    display: none !important;
+}
+
+/* ==========================================================================
+   NOTE : TOUTES CES RÈGLES UTILISENT !important
+   ==========================================================================
+   Cela garantit qu'elles s'appliquent QUOI QU'IL ARRIVE, même si d'autres
+   règles CSS tentent de les contredire. C'est essentiel dans un contexte
+   <noscript> où l'on veut FORCER un comportement spécifique.
+   ========================================================================== */
