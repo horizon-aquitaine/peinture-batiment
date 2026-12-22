@@ -11,3 +11,6 @@ Lien direct : https://horizon-aquitaine.github.io/peinture-batiment/
 Lien court : https://bit.ly/horizon-peinture
 
 Github Organization : https://github.com/HORIZON-PEINTURE
+
+Ville de Seignosse : https://www.seignosse.fr/entreprise/horizon-aquitaine
+
